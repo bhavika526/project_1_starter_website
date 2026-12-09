@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Starter Website</title>
+  <meta name="description" content="A simple starter static website built with HTML and CSS.">
+
+  <!-- STEP 3: link the stylesheet (style.css is in the same folder) -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Header with the site name and navigation -->
+  <header class="header">
+    <a class="logo" href="#home">My Website</a>
+    <nav aria-label="Main navigation">
+      <ul class="nav">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#features">Features</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- Home section -->
+    <section class="hero" id="home">
+      <h1>Welcome to My Starter Website</h1>
+      <p>This page is built with only HTML and CSS. It is a simple starting point for any website.</p>
+      <a class="button" href="#about">Learn More</a>
+    </section>
+
+    <!-- About section -->
+    <section class="section" id="about">
+      <h2>About</h2>
+      <p>
+        This is a static website. It has no database and no server code, so it
+        opens straight from a folder on your computer. You can change the text,
+        the colors and the layout to make it your own.
+      </p>
+    </section>
+
+    <!-- Features section -->
+    <section class="section alt" id="features">
+      <h2>Features</h2>
+      <div class="cards">
+        <article class="card">
+          <h3>HTML Structure</h3>
+          <p>A header, a navigation menu, a main area and a footer.</p>
+        </article>
+        <article class="card">
+          <h3>CSS Styling</h3>
+          <p>Colors, spacing and fonts are controlled from style.css.</p>
+        </article>
+        <article class="card">
+          <h3>Responsive</h3>
+          <p>The layout adjusts to phones, tablets and computers.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Contact section -->
+    <section class="section" id="contact">
+      <h2>Contact</h2>
+      <p>Write your email address or a link to your profile here.</p>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p>&copy; 2026 My Starter Website</p>
+  </footer>
+
+</body>
+</html>
